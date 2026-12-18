@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "https://ukr.warspotting.net/api/losses/russia/",
-  "fetched_at": "2026-12-17T07:24:52.428Z",
-  "record_count": 24008,
+  "fetched_at": "2026-12-18T06:47:27.582Z",
+  "record_count": 24007,
   "located_count": 14801,
   "latest_event_date": "2026-12-16",
-  "sha256": "51d035bcc569e7b7d3eaeee48143d2fd25a398f9ae23b704a9d739979d093649",
-  "added_records": 5,
-  "removed_records": 0
+  "sha256": "9003c762c31335d6e1475669086d7adcd4680ba4fab92363b76da2ba27be9c05",
+  "added_records": 0,
+  "removed_records": 1
 }
